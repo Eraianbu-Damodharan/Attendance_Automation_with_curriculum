@@ -48,28 +48,11 @@ const LoginPage: React.FC = () => {
               <GraduationCap className="h-8 w-8 text-white" />
             </div>
           </div>
-          <h2 className="mt-6 text-3xl font-bold text-gray-900">Smart Attendance System</h2>
+          <h2 className="mt-6 text-3xl font-bold text-gray-900">Vision ED</h2>
           <p className="mt-2 text-sm text-gray-600">Geo-fencing • Drop Box • Smart Curriculum</p>
         </div>
 
-        {/* Features Preview */}
-        <div className="bg-white p-6 rounded-lg shadow-sm border">
-          <div className="grid grid-cols-3 gap-4 text-center">
-            <div className="space-y-2">
-              <MapPin className="h-8 w-8 text-blue-600 mx-auto" />
-              <p className="text-xs text-gray-600">Geo-fencing</p>
-            </div>
-            <div className="space-y-2">
-              <Users className="h-8 w-8 text-green-600 mx-auto" />
-              <p className="text-xs text-gray-600">Drop Boxes</p>
-            </div>
-            <div className="space-y-2">
-              <GraduationCap className="h-8 w-8 text-purple-600 mx-auto" />
-              <p className="text-xs text-gray-600">Smart Tasks</p>
-            </div>
-          </div>
-        </div>
-
+       <br></br>
         {/* Demo Buttons */}
         <div className="bg-white p-6 rounded-lg shadow-lg border">
           <h3 className="text-lg font-semibold text-gray-900 mb-4">Quick Demo Access</h3>

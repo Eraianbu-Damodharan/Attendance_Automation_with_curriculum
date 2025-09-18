@@ -24,7 +24,7 @@ const Header: React.FC = () => {
               <GraduationCap className="h-6 w-6 text-white" />
             </div>
             <div>
-              <h1 className="text-xl font-bold text-gray-900">Smart Attendance</h1>
+              <h1 className="text-xl font-bold text-gray-900">Vision ED</h1>
               <p className="text-sm text-gray-600">Geo-fencing • Drop Box • Smart Curriculum</p>
             </div>
           </div>
